@@ -16,12 +16,16 @@ Independent developer · Studio: **Go-OnSoft**
   調整 YouTube 影片亮度的 Chrome 擴充功能
 - 🔍 [QuickTruth](https://github.com/toyakyo/QuickTruth) — Chrome extension showing Cofacts and Taiwan FactCheck Center results next to Facebook posts, plus on-device AI analysis
   在 Facebook 貼文旁顯示查核結果並提供本機 AI 分析的 Chrome 擴充功能
+- 🧪 [Factchecker](https://goonsoft.lionfree.net/evo/public/) — Multi-model voting article credibility checker (PHP), predecessor of QuickTruth
+  多模型投票式文章可信度查核網站,QuickTruth 的前身實驗
+- 🚦 [Spatial-Flow-Simulation](https://github.com/toyakyo/Spatial-Flow-Simulation) — Interactive traffic-signal and indoor pedestrian-flow simulations
+  路口號誌與室內人流的互動式模擬
 - 🛣️ RoadDig Memorial (private 私有專案) — Memorial remake of a company Android project I took over in 2012, rewritten in Kotlin + Jetpack Compose on Tainan City open data
   2012 年承接的公司 Android 專案之紀念重製版,以 Kotlin 與 Jetpack Compose 重寫,使用臺南市政府開放資料
 
 ## Skills 技能
 
-Kotlin · Jetpack Compose · Android · Python · JavaScript · Chrome Extension (MV3) · Generative AI APIs · On-device AI · GitHub Actions · Open data · System design · Operations & maintenance · System migration
+Kotlin · Jetpack Compose · Android · Python · JavaScript · Chrome Extension (MV3) · Generative AI APIs · On-device AI · GitHub Actions · PHP · SQLite · Simulation · Open data · System design · Operations & maintenance · System migration
 
 ## Contact 聯絡
 
