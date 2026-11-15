@@ -18,11 +18,11 @@ Independent developer · Studio: **Go-OnSoft**
   在 Facebook 貼文旁顯示查核結果並提供本機 AI 分析的 Chrome 擴充功能
 - 🧵 [QuickTruth for Threads](https://chromewebstore.google.com/detail/quicktruth-for-threads/gablocinafnbpcchcilolcmkklhhfbje) — Chrome extension (v1.2.0; zh / en / ja) that breaks down Threads posts with on-device AI, adds a whole-thread tool for reply stance and discussion focus, and prepares copy-only questions for Meta AI; no network requests
   Chrome 擴充功能(v1.2.0,中/英/日):以本機 AI 拆解 Threads 貼文語意、句型與手法,新增「整串」回覆立場與討論焦點分析,並備好給 Meta AI 的提問,無任何對外網路請求
-- 🧪 [Factchecker](https://goonsoft.lionfree.net/evo/public/) — Multi-model voting article credibility checker (PHP), predecessor of QuickTruth
+- 🧪 [Factchecker](https://toyakyo.github.io/project-factchecker.html) — Multi-model voting article credibility checker (PHP), predecessor of QuickTruth
   多模型投票式文章可信度查核網站,QuickTruth 的前身實驗
 - 🚦 [Spatial-Flow-Simulation](https://github.com/toyakyo/Spatial-Flow-Simulation) — Interactive traffic-signal and indoor pedestrian-flow simulations
   路口號誌與室內人流的互動式模擬
-- 🛣️ RoadDig Memorial (private 私有專案) — Memorial remake of a company Android project I took over in 2012, rewritten in Kotlin + Jetpack Compose on Tainan City open data
+- 🛣️ [RoadDig Memorial](https://toyakyo.github.io/project-roaddig.html) (private 私有專案) — Memorial remake of a company Android project I took over in 2012, rewritten in Kotlin + Jetpack Compose on Tainan City open data
   2012 年承接的公司 Android 專案之紀念重製版,以 Kotlin 與 Jetpack Compose 重寫,使用臺南市政府開放資料
 
 ## Skills 技能
