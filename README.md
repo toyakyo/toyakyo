@@ -14,8 +14,10 @@ Independent developer · Studio: **Go-OnSoft**
   AI 遊戲截圖翻譯工具
 - 🔆 [BrightTube](https://github.com/toyakyo/BrightTube) — Chrome extension to adjust YouTube video brightness
   調整 YouTube 影片亮度的 Chrome 擴充功能
-- 🔍 [QuickTruth](https://github.com/toyakyo/QuickTruth) — Chrome extension showing Cofacts and Taiwan FactCheck Center results next to Facebook posts, plus on-device AI analysis
+- 🔍 [QuickTruth](https://chromewebstore.google.com/detail/quicktruth/deiajfknpkckimmjkfbgdknfokebjhkk) — Chrome extension showing Cofacts and Taiwan FactCheck Center results next to Facebook posts, plus on-device AI analysis
   在 Facebook 貼文旁顯示查核結果並提供本機 AI 分析的 Chrome 擴充功能
+- 🧵 [QuickTruth for Threads](https://chromewebstore.google.com/detail/quicktruth-for-threads/gablocinafnbpcchcilolcmkklhhfbje) — Chrome extension that breaks down Threads posts with on-device AI and prepares a copy-only question for Meta AI; no network requests
+  以本機 AI 拆解 Threads 貼文語意、句型與手法,並備好給 Meta AI 提問的 Chrome 擴充功能,無任何對外網路請求
 - 🧪 [Factchecker](https://goonsoft.lionfree.net/evo/public/) — Multi-model voting article credibility checker (PHP), predecessor of QuickTruth
   多模型投票式文章可信度查核網站,QuickTruth 的前身實驗
 - 🚦 [Spatial-Flow-Simulation](https://github.com/toyakyo/Spatial-Flow-Simulation) — Interactive traffic-signal and indoor pedestrian-flow simulations
