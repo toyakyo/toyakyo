@@ -41,8 +41,8 @@ Independent developer · Studio: **Go-OnSoft**
 
 - 🔍 [QuickTruth](https://chromewebstore.google.com/detail/quicktruth/deiajfknpkckimmjkfbgdknfokebjhkk) — Chrome extension showing Cofacts and Taiwan FactCheck Center results next to Facebook posts, plus on-device AI analysis
   在 Facebook 貼文旁顯示查核結果並提供本機 AI 分析的 Chrome 擴充功能
-- 🧵 [QuickTruth for Threads](https://chromewebstore.google.com/detail/quicktruth-for-threads/gablocinafnbpcchcilolcmkklhhfbje) — Chrome extension (v1.2.0; zh / en / ja) that breaks down Threads posts with on-device AI, adds a whole-thread tool for reply stance and discussion focus, and prepares copy-only questions for Meta AI; no network requests
-  Chrome 擴充功能(v1.2.0,中/英/日):以本機 AI 拆解 Threads 貼文語意、句型與手法,新增「整串」回覆立場與討論焦點分析,並備好給 Meta AI 的提問,無任何對外網路請求
+- 🧵 [QuickTruth for Threads](https://chromewebstore.google.com/detail/quicktruth-for-threads/gablocinafnbpcchcilolcmkklhhfbje) — Chrome extension (v1.2.1; zh / en / ja) that breaks down Threads posts with on-device AI, adds a whole-thread tool for reply stance and discussion focus, and prepares copy-only questions for Meta AI; no network requests
+  Chrome 擴充功能(v1.2.1,中/英/日):以本機 AI 拆解 Threads 貼文語意、句型與手法,新增「整串」回覆立場與討論焦點分析,並備好給 Meta AI 的提問,無任何對外網路請求
 - 🧪 [Factchecker](https://toyakyo.github.io/project-factchecker.html) — Multi-model voting article credibility checker (PHP), predecessor of QuickTruth
   多模型投票式文章可信度查核網站,QuickTruth 的前身實驗
 - 🗣️ Multi-Agent Decision System — AI roles hold a meeting in a chosen style and reach a conclusion; OpenRouter, local Ollama or multi-model Fusion
@@ -68,8 +68,8 @@ Independent developer · Studio: **Go-OnSoft**
   零依賴的街機大廳網站:十台機台、純原生 HTML / CSS / JavaScript,目前五款可玩(清版動作、射擊、格鬥、3D 賽車、最終回合)
 - 🧱 Stacklaw 疊律方塊 (private 私有) — Falling-block puzzle where you freely combine five elimination rules, with chain scoring (Godot 4, web build); the rule system and gameplay are my own design
   規則可自由組合的落塊消除遊戲:五條各自獨立的消除法則與連鎖加分(Godot 4 網頁版),玩法與規則系統為自行設計
-- 🔢 1A2B (in refactor 重構中) — Number-guessing Android game, first published on Google Play in 2015, now being rebuilt
-  猜數字 Android 遊戲,2015 年首次上架 Google Play,目前重構中
+- 🔢 [1A2B Guess 猜數字](https://play.google.com/store/apps/details?id=tw.goonsoft.abgame.toya) — Classic number-guessing puzzle for Android on Google Play: 21 achievements, records, hints and a scratch pad, 5 languages, offline, no ads
+  經典 1A2B 猜數字益智遊戲(Android,已上架 Google Play):21 種成就、歷史紀錄、提示與手寫區,支援 5 種語言,離線、無廣告
 
 ## Skills 技能
 
