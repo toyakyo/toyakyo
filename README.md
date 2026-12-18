@@ -22,6 +22,18 @@ Independent developer · Studio: **Go-OnSoft**
   Windows 桌面圖示整理工具:自動分成可拖曳的半透明群組
 - 📈 System Monitor (private 私有) — Local dashboard for CPU / memory / network / disk / GPU and local AI tools (FastAPI)
   本機系統與 AI 工具監控儀表板
+- 🚚 [AppRelo](https://github.com/toyakyo/apprelo) — Windows tool that moves an installed program's folder to another NTFS drive while keeping the original path working through a junction (early release)
+  Windows 工具:把已安裝程式的資料夾搬到另一個磁碟,並以連結保留原路徑(早期版本)
+- ⌨️ BopoSwitch (private 私有) — Tiny Rust background tool that fixes Zhuyin accidentally typed in English mode (prototype)
+  Rust 寫的常駐小工具:自動修正英文模式下誤打出的注音亂碼(雛形)
+- 📊 deskaiquota (private 私有) — Always-on-top desktop widget (Tauri v2) showing subscription AI usage quotas and reset times, fed by a companion Chrome extension; personal use
+  置頂桌面小工具(Tauri v2):集中顯示訂閱制 AI 的額度與重置時間,搭配 Chrome 擴充功能取得資料(自用)
+- 🧩 UpdateHub — Chrome extension that collects announcements from RSS, websites, Facebook and X, tidies them into posts (optional on-device AI rewrite), and publishes them to your own page or group after review
+  Chrome 擴充功能:從 RSS、官網、Facebook、X 擷取公告,整理成貼文(可用本機 AI 改寫),審核後發佈到自己的粉專或社團
+- 🤖 Neurodesk — Chrome extension for local AI assistants (Ollama, LM Studio, Jan), with a right-click "send selection to ask" menu
+  本地 AI 助手 Chrome 擴充功能,支援 Ollama、LM Studio、Jan,可從右鍵選單把選取文字帶去提問
+- 🈶 cPanel zh-TW — Chrome extension that shows the English cPanel interface in Traditional Chinese through an editable translation table, without changing anything on the server
+  Chrome 擴充功能:以可編輯的對照表把英文 cPanel 介面顯示為正體中文,不更動主機端任何設定
 - 🛣️ [RoadDig Memorial](https://toyakyo.github.io/project-roaddig.html) (private 私有專案) — Memorial remake of a company Android project I took over in 2012, rewritten in Kotlin + Jetpack Compose on Tainan City open data
   2012 年承接的公司 Android 專案之紀念重製版,以 Kotlin 與 Jetpack Compose 重寫,使用臺南市政府開放資料
 
@@ -35,6 +47,8 @@ Independent developer · Studio: **Go-OnSoft**
   多模型投票式文章可信度查核網站,QuickTruth 的前身實驗
 - 🗣️ Multi-Agent Decision System — AI roles hold a meeting in a chosen style and reach a conclusion; OpenRouter, local Ollama or multi-model Fusion
   多位 AI 角色依會議風格討論並做出結論,支援 OpenRouter、本機 Ollama 與多模型綜合
+- 🏷️ Grokplater — Chrome extension that collects hashtags from X posts and pre-fills a question for standalone Grok to find trending tags, then verifies popularity with X search
+  Chrome 擴充功能:在 X 貼文上收集標籤並預填問題給 Grok,取得熱門主題標籤並以 X 搜尋驗證熱度
 
 ### Games & simulation 遊戲與模擬
 
@@ -50,10 +64,16 @@ Independent developer · Studio: **Go-OnSoft**
   武俠風格 RPG,20 章劇本完稿,8-bit 版製作中
 - 🏛️ one-of-113 (private 私有) — Fictional, anonymized single-player legislature simulation built on open data
   虛構、匿名化的單機立法院模擬遊戲,以開放資料為基礎
+- 🕹️ corner-arcade 路邊的電動間 — A zero-dependency arcade lobby of ten cabinets in plain HTML / CSS / JavaScript; five are playable (brawler, shooter, fighter, 3D racer, finale)
+  零依賴的街機大廳網站:十台機台、純原生 HTML / CSS / JavaScript,目前五款可玩(清版動作、射擊、格鬥、3D 賽車、最終回合)
+- 🧱 Stacklaw 疊律方塊 (private 私有) — Falling-block puzzle where you freely combine five elimination rules, with chain scoring (Godot 4, web build); the rule system and gameplay are my own design
+  規則可自由組合的落塊消除遊戲:五條各自獨立的消除法則與連鎖加分(Godot 4 網頁版),玩法與規則系統為自行設計
+- 🔢 1A2B (in refactor 重構中) — Number-guessing Android game, first published on Google Play in 2015, now being rebuilt
+  猜數字 Android 遊戲,2015 年首次上架 Google Play,目前重構中
 
 ## Skills 技能
 
-Kotlin · Jetpack Compose · Godot 4 · C# / WPF · Android · Python · JavaScript · Chrome Extension (MV3) · Generative AI APIs · On-device AI · GitHub Actions · PHP · SQLite · Simulation · Open data · System design · Operations & maintenance · System migration
+Kotlin · Jetpack Compose · Godot 4 · C# / WPF · Rust · Tauri · Android · Python · JavaScript · Chrome Extension (MV3) · Generative AI APIs · On-device AI · Local LLMs (Ollama / LM Studio) · GitHub Actions · PHP · SQLite · Simulation · Open data · System design · Operations & maintenance · System migration
 
 ## Contact 聯絡
 
