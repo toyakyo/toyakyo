@@ -6,7 +6,8 @@ Independent developer · Studio: **Go-OnSoft**
 20+ years of software development: building systems from scratch, operations & maintenance, and migrating systems across heterogeneous platforms / upgrading architecture.
 20 年以上軟體開發經驗:從零規劃開發、系統維運、系統異質平台轉換與架構升級。
 
-🌐 Website 個人網站: **https://toyakyo.github.io/**
+🌐 Website 個人網站: **https://toyakyo.github.io/**  
+🏠 Go-OnSoft studio site 工作室網站: **https://goonsoft.tw2.nde.tw/index.php**
 
 ## Projects 作品
 
