@@ -15,6 +15,8 @@ Independent developer · Studio: **Go-OnSoft**
 
 - 🎮 [LangForge](https://github.com/toyakyo/LangForge) — AI-powered game screenshot translator for Windows
   AI 遊戲截圖翻譯工具
+- 🪟 LangForge LiveR (private 私有) — Real-time translation window: reads a game window, recognizes Japanese text and draws the Traditional Chinese translation back in place, running on your own PC (ONNX OCR + Ollama, Rust)
+  即時翻譯視窗:讀取遊戲畫面、認出日文並把繁體中文蓋回原位,辨識與翻譯在自己的電腦上執行
 - 🌐 LangForge RetroX (private 私有) — Text-localization / translation tool driven by local AI (Ollama), with a graphical front end
   以本機 AI 進行文字在地化的翻譯工具,具圖形介面
 - 🔆 [BrightTube](https://github.com/toyakyo/BrightTube) — Chrome extension to adjust YouTube video brightness
@@ -67,9 +69,9 @@ Independent developer · Studio: **Go-OnSoft**
   武俠風格 RPG,20 章劇本完稿,8-bit 版製作中
 - 🏛️ one-of-113 (private 私有) — Fictional, anonymized single-player legislature simulation built on open data
   虛構、匿名化的單機立法院模擬遊戲,以開放資料為基礎
-- 🕹️ [corner-arcade 路邊的電動間](https://goonsoft.tw2.nde.tw/arcade/) — A zero-dependency arcade lobby of ten cabinets in plain HTML / CSS / JavaScript; five are playable (brawler, shooter, fighter, 3D racer, finale)
-  零依賴的街機大廳網站:十台機台、純原生 HTML / CSS / JavaScript,目前五款可玩(清版動作、射擊、格鬥、3D 賽車、最終回合)
-- 🧱 Stacklaw 疊律方塊 (private 私有) — Falling-block puzzle where you freely combine five elimination rules, with chain scoring (Godot 4, web build); the rule system and gameplay are my own design
+- 🕹️ [corner-arcade 路邊的電動間](https://goonsoft.tw2.nde.tw/arcade/) — A zero-dependency arcade lobby of ten cabinets in plain HTML / CSS / JavaScript; seven are playable (brawler, falling-block puzzle, two shooters, fighter, 3D racer, finale)
+  零依賴的街機大廳網站:十台機台、純原生 HTML / CSS / JavaScript,目前七款可玩(清版動作、落塊消除、兩款射擊、格鬥、3D 賽車、最終回合)
+- 🧱 [Stacklaw 疊律方塊](https://goonsoft.tw2.nde.tw/arcade/Lcabinet/game-02/ruleform.html) — Falling-block puzzle where you freely combine five elimination rules, with chain scoring (Godot 4, web build); the rule system and gameplay are my own design
   規則可自由組合的落塊消除遊戲:五條各自獨立的消除法則與連鎖加分(Godot 4 網頁版),玩法與規則系統為自行設計
 - 🔢 [1A2B Guess 猜數字](https://play.google.com/store/apps/details?id=tw.goonsoft.abgame.toya) — Classic number-guessing puzzle for Android on Google Play: 21 achievements, records, hints and a scratch pad, 5 languages, offline, no ads
   經典 1A2B 猜數字益智遊戲(Android,已上架 Google Play):21 種成就、歷史紀錄、提示與手寫區,支援 5 種語言,離線、無廣告
